@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 術語・台灣用法對照</title>
+  <meta name="description" content="AI 常見英文術語在台灣的實際用法對照：要不要翻、大家怎麼講、例句。純靜態網頁，可離線。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">AI 術語・台灣用法</div>
+    <a class="gh-link" href="https://github.com/ilovecat1005/zh-tw-ai-glossary" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <main>
+    <h1>AI 術語，台灣到底怎麼講？</h1>
+    <p class="tagline">
+      讀文件、開會、寫報告時總會遇到：這個詞要不要翻？翻了會不會没人聽懂？
+      這頁整理 AI 常見術語在台灣的實際用法——大家口語怎麼講、正式文件怎麼寫、還有例句。
+    </p>
+
+    <div class="bar">
+      <input id="query" type="search" placeholder="搜尋英文、中文或說明……" autocomplete="off" />
+      <div id="category-chips"></div>
+    </div>
+
+    <div id="cards"></div>
+    <p id="empty" class="muted" hidden>没有符合的詞條。</p>
+
+    <p class="contribute">
+      用法收錄自台灣社群的實際慣例，没有標準答案。覺得某個條目講法過時、或有該收錄的詞，歡迎開
+      <a href="https://github.com/ilovecat1005/zh-tw-ai-glossary/issues">issue</a> 或直接
+      <a href="https://github.com/ilovecat1005/zh-tw-ai-glossary/pulls">改 <code>terms.js</code> 發 PR</a>。
+    </p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
