@@ -34,7 +34,7 @@ export const TERMS = [
     en: "token", zh: "token（通常不翻）",
     category: "基礎概念",
     body: "模型處理文字的最小單位，大約一個漢字或半個英文單字。計費、長度限制都用它算。",
-    note: "硬要翻會變成「詞符」「權符」，但没人這樣講。",
+    note: "硬要翻會變成「詞符」「權符」，但沒人這樣講。",
   },
   {
     en: "hallucination", zh: "幻覺",
@@ -84,7 +84,7 @@ export const TERMS = [
     en: "temperature", zh: "溫度",
     category: "模型技術",
     body: "控制輸出隨機程度的旋鈕。調低答案穩定保守，調高更有創意也更容易失控。",
-    note: "直接講 temperature，参数名也一樣。",
+    note: "直接講 temperature，參數名也一樣。",
   },
   {
     en: "multimodal", zh: "多模態",
@@ -95,7 +95,7 @@ export const TERMS = [
   {
     en: "tool use / function calling", zh: "工具使用／函式呼叫",
     category: "應用與工程",
-    body: "讓模型决定什麼時候呼叫你準備好的函式——查天氣、下訂單、跑 SQL，讓它動手而不只是動口。",
+    body: "讓模型決定什麼時候呼叫你準備好的函式——查天氣、下訂單、跑 SQL，讓它動手而不只是動口。",
     note: "工程場合講 tool use 或 function calling 都通。",
   },
   {
