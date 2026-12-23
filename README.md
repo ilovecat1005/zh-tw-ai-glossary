@@ -32,3 +32,7 @@ node --check terms.js && node --check app.js   # 改完至少跑一下語法檢�
 ## 授權
 
 MIT
+
+## 已併入 de-slop
+
+詞條已併入 [de-slop](https://github.com/ilovecat1005/de-slop) 的「詞彙表」頁（線上：<https://ilovecat1005.github.io/de-slop/>，點「詞彙表」），與台灣用語檢查放在一起維護。這個 repo 不刪除，保留歷史；新詞條請到 de-slop 提出。
